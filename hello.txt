@@ -1,1 +1,1 @@
-Initial commit - added hello.txt
+This is my first update in laboratory 1
